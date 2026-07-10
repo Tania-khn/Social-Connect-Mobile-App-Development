@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logo-grad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1" />
+      <stop offset="0.5" stop-color="#8B5CF6" />
+      <stop offset="1" stop-color="#EC4899" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect width="120" height="120" rx="32" fill="url(#logo-grad)" />
+  <!-- Three connected circles representing people connecting -->
+  <circle cx="60" cy="38" r="14" fill="white" fill-opacity="0.95" />
+  <circle cx="38" cy="78" r="14" fill="white" fill-opacity="0.8" />
+  <circle cx="82" cy="78" r="14" fill="white" fill-opacity="0.8" />
+  <!-- Connection lines -->
+  <line x1="60" y1="52" x2="42" y2="68" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.6" />
+  <line x1="60" y1="52" x2="78" y2="68" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.6" />
+  <line x1="50" y1="78" x2="70" y2="78" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.4" />
+  <!-- Small dots inside circles -->
+  <circle cx="60" cy="38" r="5" fill="#6366F1" />
+  <circle cx="38" cy="78" r="5" fill="#8B5CF6" />
+  <circle cx="82" cy="78" r="5" fill="#EC4899" />
+</svg>
