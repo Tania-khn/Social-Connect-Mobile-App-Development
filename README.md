@@ -1,4 +1,9 @@
-# Social Connect
+# Social-Connect-Mobile-App-Development
+
+A feature-rich social media application built to help users connect, share content, and engage with others through a smooth and interactive mobile experience.
+Resources
+
+## Social Connect
 
 A modern social connect mobile app built with **React Native CLI**, **Firebase**, and the **React Context API**. Designed as an internship-grade task that exercises authentication, navigation, real-time data, push notifications, animations, and responsive UI.
 
