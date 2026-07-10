@@ -2,8 +2,6 @@
 
 A modern social connect mobile app built with **React Native CLI**, **Firebase**, and the **React Context API**. Designed as an internship-grade task that exercises authentication, navigation, real-time data, push notifications, animations, and responsive UI.
 
-> Modern social design — indigo-to-violet gradient (`#6366F1 → #8B5CF6`), rounded cards, soft shadows, system fonts.
-
 ---
 
 ## ✨ Features
@@ -294,18 +292,6 @@ yarn format        # run Prettier
 - **react-native-linear-gradient** for brand gradients
 - **react-native-vector-icons** (MaterialCommunityIcons)
 - **ESLint** + **Prettier** for code quality
-
----
-
-## 📦 What Interns Can Extend
-
-1. **Dark mode** — `ThemeContext` already has a `mode` field; add a `darkColors` palette and a switch in Settings.
-2. **Follow / unfollow** — new `follows` collection + filtered feed query.
-3. **Direct messages** — subcollection under `chats/{chatId}/messages`.
-4. **Stories** — 24h TTL posts with image-only.
-5. **Search** — Algolia or Firestore `where` queries on `displayName`.
-6. **Image moderation** — Firebase Functions + Cloud Vision API.
-7. **Offline queue** — already get free Firestore offline cache; add explicit retry UI for failed posts.
 
 ---
 
